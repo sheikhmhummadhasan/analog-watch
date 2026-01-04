@@ -1,0 +1,72 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(0, 0, 0);
+}
+body{
+    background-image: url(japan-background-digital-art.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background: transparent;
+    backdrop-filter: blur(5px);
+    position: relative;
+    box-shadow: 0px 0px 10px #ff00ee;
+}
+.watch .time{
+    position: absolute;
+    transform: rotate(calc(30deg*var(--i)));
+    inset: 12px;
+    text-align: center;
+}
+.watch .time b{
+    transform: rotate(calc(-30deg * var(--i)));
+    display: inline-block;
+}
+.center{
+    height: 7px;
+    width: 7px;
+    background-color: rgb(0, 0, 0);
+    position: absolute;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+}
+.hand{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform-origin:bottom ;
+}
+.hour{
+    height: 45px;
+    width: 5px;
+    background-color: black;
+    border-radius: 5px;
+    display: block;
+}
+.min{
+    height: 50px;
+    width: 3px;
+    background-color: red;
+    border-radius: 3px;
+    display: block;
+}
+.sec{
+    height: 55px;
+    width: 1.5px;
+    background-color: rgb(29, 29, 122);
+    border-radius: 1px;
+    display: block;
+}
